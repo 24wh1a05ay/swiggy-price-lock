@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@theme{--color-brand:#fc8019;--font-sans:"Plus Jakarta Sans",system-ui,sans-serif}
+@layer components{.btn{@apply rounded-xl bg-brand px-5 py-3 font-semibold text-white transition hover:brightness-95 cursor-pointer disabled:bg-gray-300 disabled:cursor-not-allowed}
+.chip{@apply rounded-full border border-gray-200 px-4 py-2 text-sm cursor-pointer hover:border-brand}.on{@apply border-brand bg-orange-50 text-orange-700 font-semibold}
+.card{@apply rounded-2xl border border-gray-100 bg-white shadow-sm}}
